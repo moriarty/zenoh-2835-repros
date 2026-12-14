@@ -1,0 +1,3 @@
+[2m2026-12-13T20:54:39.568207Z[0m [32m INFO[0m ThreadId(02) [2mzenoh::net::runtime[0m[2m:[0m Using ZID: b59337e37d85d9d3ea9c21ae60f5f634
+[2m2026-12-13T20:54:39.568908Z[0m [32m INFO[0m ThreadId(02) [2mzenoh::net::runtime::orchestrator[0m[2m:[0m Zenoh can be reached at: tcp/172.20.0.2:7447
+Started Zenoh router with id b59337e37d85d9d3ea9c21ae60f5f634
